@@ -1,6 +1,6 @@
 cask "sunclax" do
-  version "2026.11.1"
-  sha256 "6d83f72f18770a1d72c178c873d67e23e21ad527fd675f26deccaf634b8b0910"
+  version "2026.11.2"
+  sha256 "515d7f56467724c8d55e8f59292fbcecf929aeb187007cea87ac9e16c54aa47a"
 
   url "https://dl.maxclax.com/Sunclax-#{version}.dmg"
   name "Sunclax"
